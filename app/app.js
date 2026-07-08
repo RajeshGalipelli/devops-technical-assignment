@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
         <h1>DevOps Technical Assignment</h1>
         <h2>Application Successfully Deployed on AWS EC2</h2>
         <p>Name: Rajesh Galipelli</p>
-        <p>Status: Running Successfully</p>
+        <p>Status: Auto Deployment Successful</p>
     `);
 });
 
